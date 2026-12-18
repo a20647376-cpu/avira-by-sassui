@@ -4,6 +4,9 @@ Luxury fragrance website: perfumes, fragrance mists, wax balms and bundle packs.
 
 Built with plain HTML, CSS and JavaScript (no build step).
 
+## Live Demo
+[Visit AVIRA by Sassui](https://lnkd.in/gYK58rgy)
+
 ## Features
 - Collections and Bundle Packs open from the menu
 - Shopping bag with quantity controls and "Copy Order Summary"
